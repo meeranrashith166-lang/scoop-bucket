@@ -1,12 +1,12 @@
 {
-    "version": "7.1.0",
+    "version": "7.2.0",
     "description": "100% offline AI background removal software for Windows (Community Free with 2 free Pro trials & Pro Subscription)",
     "homepage": "https://backg-remover.meeranrashith166.workers.dev",
     "license": "Freemium",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/meeranrashith166-lang/BGRemover/releases/download/v7.1.0/BG_Remover_Setup.exe",
-            "hash": "6a7cd79e153549fc8d39867ac33863ccb6f80d7d7db9127d6dd843c552f265ff"
+            "url": "https://github.com/meeranrashith166-lang/BGRemover/releases/download/v7.2.0/BG_Remover_Setup.exe",
+            "hash": "a4a048a9e676e3a0a3d53f1688bdb1540d6013195d6ff8e9ef713bc397a4492b"
         }
     },
     "innosetup": true,
